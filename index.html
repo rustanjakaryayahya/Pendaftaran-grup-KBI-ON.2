@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pendaftaran KBI</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    background:black;
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.kotak{
+    width:360px;
+    background:#efefef;
+    border-radius:20px;
+    padding:15px;
+}
+
+.atas{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo{
+    width:95px;
+    height:95px;
+    border-radius:50%;
+    border:3px solid black;
+}
+
+.judul{
+    font-size:23px;
+    line-height:35px;
+}
+
+.form{
+    margin-top:15px;
+    background:#2f7d1d;
+    border:10px solid black;
+    border-radius:20px;
+    padding:20px;
+}
+
+.form p{
+    font-size:30px;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+input{
+    width:100%;
+    height:40px;
+    border:none;
+    border-radius:10px;
+    font-size:20px;
+    padding-left:10px;
+}
+
+.bawah{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:15px;
+}
+
+.pesan{
+    width:150px;
+    height:95px;
+    background:#ff4343;
+    border:8px solid blue;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-size:22px;
+    color:white;
+    padding:5px;
+}
+
+.upload{
+    width:90px;
+    height:95px;
+    border-radius:15px;
+    border:5px solid black;
+    background:white;
+    font-size:18px;
+}
+
+.don{
+    width:95px;
+    height:95px;
+    border-radius:20px;
+    border:8px solid pink;
+    background:lime;
+    font-size:28px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="kotak">
+
+    <div class="atas">
+
+        <!-- GANTI logo.png dengan foto logo kamu -->
+        <img src="logo.png" class="logo">
+
+        <div class="judul">
+            selamat datang di<br>
+            pendaftaran KBI
+        </div>
+
+    </div>
+
+    <div class="form">
+
+        <p>nama lengkap:</p>
+        <input type="text">
+
+        <p>nama panggilan:</p>
+        <input type="text">
+
+        <p>umur:</p>
+        <input type="number">
+
+        <p>nama akun tiktok:</p>
+        <input type="text">
+
+        <p>kota dan pulau:</p>
+        <input type="text">
+
+    </div>
+
+    <div class="bawah">
+
+        <div class="pesan" id="pesan">
+            belum masuk grup
+        </div>
+
+        <button class="upload">
+            UP<br>
+            FOTO<br>
+            TIKTOK
+        </button>
+
+        <button class="don" onclick="masukGrup()">
+            don
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+/* ===========================
+   TEMPAT SIMPAN LINK GRUP WA
+=========================== */
+
+let linkGrupWhatsapp =
+"https://chat.whatsapp.com/HMhalEEUHhVCmCRSaMBNn6";
+
+/* ===========================
+   TOMBOL DON
+=========================== */
+
+function masukGrup(){
+
+    document.getElementById("pesan").innerHTML =
+    "silakan masuk grup";
+
+    window.location.href = linkGrupWhatsapp;
+
+}
+
+</script>
+
+</body>
+  </html>
